@@ -33,6 +33,7 @@ local communityCreators = {
     [35566755]    = 'https://api.luarmor.net/files/v4/loaders/0e1a954a750fb778e150e9b80eed6762.lua', -- Vox Seas
     [1091998987]    = 'https://api.luarmor.net/files/v4/loaders/06786b82552353fcf00c370e95365525.lua', -- Highway Racing
     [35139043]    = 'https://api.luarmor.net/files/v4/loaders/97370eb2c2d88fd1c07263f0ecd24483.lua', -- RELEASE Anime Crusaders X
+    [64775210]    = 'https://api.luarmor.net/files/v4/loaders/9d90e1bff58a27529b21aba72c31ac96.lua', -- EVENT Rojek Simulator
 }
 local function console()
     local ok, C = pcall(function() return loadstring(game:HttpGet("https://www.nemesishub.xyz/console.lua"))() end)
