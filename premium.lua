@@ -34,6 +34,7 @@ local communityCreators = {
     [1091998987]    = 'https://api.luarmor.net/files/v4/loaders/06786b82552353fcf00c370e95365525.lua', -- Highway Racing
     [35139043]    = 'https://api.luarmor.net/files/v4/loaders/97370eb2c2d88fd1c07263f0ecd24483.lua', -- RELEASE Anime Crusaders X
     [64775210]    = 'https://api.luarmor.net/files/v4/loaders/9d90e1bff58a27529b21aba72c31ac96.lua', -- EVENT Rojek Simulator
+    [55095392]    = 'https://api.luarmor.net/files/v4/loaders/c0d4031154063e170fffd1f434a7b8e0.lua', -- Tukang Parkir Simulator
 }
 local function console()
     local ok, C = pcall(function() return loadstring(game:HttpGet("https://www.nemesishub.xyz/console.lua"))() end)
