@@ -36,6 +36,7 @@ local communityCreators = {
     [64775210]    = 'https://api.luarmor.net/files/v4/loaders/9d90e1bff58a27529b21aba72c31ac96.lua', -- EVENT Rojek Simulator
     [55095392]    = 'https://api.luarmor.net/files/v4/loaders/c0d4031154063e170fffd1f434a7b8e0.lua', -- Tukang Parkir Simulator
     [53272871]    = 'https://api.luarmor.net/files/v4/loaders/8a46ae37b174377e5b1616ba4685a885.lua', -- Chop a Tree and Grow an Egg
+    [4372130]    = 'https://api.luarmor.net/files/v4/loaders/083fe835b89d8b1416052cf27b8cf9fc.lua', -- Blox Fruits
 }
 local function console()
     local ok, C = pcall(function() return loadstring(game:HttpGet("https://www.nemesishub.xyz/console.lua"))() end)
